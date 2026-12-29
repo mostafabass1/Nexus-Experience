@@ -1,4 +1,4 @@
- <!-- NEXUS animated README -->
+<!-- NEXUS animated README -->
 
 <div align="center">
 
@@ -221,4 +221,3 @@ Let's connect.
 <sub>© 2026 NEXUS · An independent digital universe.</sub>
 
 </div>
-
